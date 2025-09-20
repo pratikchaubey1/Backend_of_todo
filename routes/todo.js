@@ -6,7 +6,7 @@ const GettodoId = require('../controller/GetTodoid')
 const UpdateTodo = require('../controller/UpdateTodo')
 const DeleteTodo = require('../controller/DeleteTodo')
 
-router.post('/Todo', createTodo)
+router.post('/Todo',createTodo)
 router.get('/GetTodo',Gettodo)
 router.get('/GetTodo/:id',GettodoId)
 router.put('/UpdateTodo/:id',UpdateTodo)

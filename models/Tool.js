@@ -1,19 +1,18 @@
-const mongoose = require('mongoose');
+const mongoose = require('mongoose')
 
-const todoSchema  = new mongoose.Schema (
+const todoSchema = new mongoose.Schema(
     {
-        title: {
+        title:{
             type: String,
             required: true
         },
         description:{
-                 type: String,
-                 required: true ,
-                 maxLength: 50
+            type: String,
+            required: true,
+            maxLength: 50
         },
-
     },
-            { timestamps: true }
+     {timeseries: true}
 );
 
 module.exports = mongoose.model("Todo",todoSchema)
