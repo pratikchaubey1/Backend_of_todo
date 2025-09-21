@@ -19,4 +19,3 @@ app.listen(port,()=>{
 })
 
 const dbconnect = require('./Config/database')
-dbconnect()
